@@ -1,0 +1,11 @@
+
+venv/
+**/venv/
+
+
+audio/
+**/audio/
+
+
+__pycache__/
+*.pyc
